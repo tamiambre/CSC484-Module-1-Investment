@@ -1,0 +1,23 @@
+﻿START
+
+
+Set principal to 1000
+Set annual return rate to 0.07
+
+
+Create investment calculator window
+
+
+FOR year 1 through 30
+    Calculate amount = principal * (1 + rate) ^ year
+    Print investment amount
+    Display investment amount in window
+
+
+    IF year is 10, 20, or 30
+        Highlight result in green
+    END IF
+END FOR
+
+
+END
